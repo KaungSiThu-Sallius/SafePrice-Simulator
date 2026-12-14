@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+interpret
+mapie
+plotly
+scikit-learn
